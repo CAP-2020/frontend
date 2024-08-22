@@ -5,6 +5,6 @@ const path = require('path');
 
   output:{
     path: path.resolve(__dirname, 'dist'),
-  filemane: 'bundle.js'
+  filename: 'bundle.js'
   }
  };
