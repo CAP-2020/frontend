@@ -5,6 +5,13 @@ const path = require('path');
 
   output:{
     path: path.resolve(__dirname, 'dist'),
-  filename: 'bundle.js'
+    filename: 'bundle.js'
+  },
+  module: {
+    rules: [
+      { test: /\.css$/,
+        use: ['css-loader','style-loader']  //webpackは後ろから実行される
+      }  
+    ]
   }
  };
