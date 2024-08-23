@@ -9,8 +9,8 @@ const path = require('path');
   },
   module: {
     rules: [
-      { test: /\.css$/,
-        use: ['style-loader','css-loader']  //webpackは後ろから実行される
+      { test: /\.(sass|scss)$/,
+        use: ['style-loader','css-loader','sass-loader']  //webpackは後ろから実行される
       }  
     ]
   }
