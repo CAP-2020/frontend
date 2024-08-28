@@ -1,4 +1,5 @@
 const path = require('path');
+const MiniCssExtractPlugin = require("mini-css-extract-plugin");
 
  module.exports = {
   entry: './src/index.js',
@@ -10,7 +11,7 @@ const path = require('path');
   module: {
     rules: [
       { test: /\.(sass|scss)$/,
-        use: ['style-loader','css-loader','sass-loader']  //webpackは後ろから実行される
+        use: [MiniCssExtractPlugin.loader,'css-loader','sass-loader']  //webpackは後ろから実行される
       },
       {test: /\.m?js$/,
        exclude: /node_modules/,
@@ -19,7 +20,10 @@ const path = require('path');
           options: {
           presets: ['@babel/preset-env']}}}
     ]
-  }
+  },
+  plugins: [new MiniCssExtractPlugin({
+    filename: "style.css",
+  })]
  };
 
       
