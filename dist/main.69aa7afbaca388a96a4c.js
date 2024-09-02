@@ -1,0 +1,2 @@
+/*! For license information please see main.69aa7afbaca388a96a4c.js.LICENSE.txt */
+(()=>{"use strict";var e={"./src/style.scss":(e,r,t)=>{t.r(r)}},r={};function t(o){var s=r[o];if(void 0!==s)return s.exports;var n=r[o]={exports:{}};return e[o](n,n.exports,t),n.exports}t.r=e=>{"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})};t.r({});t("./src/style.scss");window.addEventListener("load",(function(){alert("babelテストです！")}))})();
