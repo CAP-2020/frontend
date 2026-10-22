@@ -1,0 +1,8 @@
+# npm でインストールしたライブラリ（npm install で復元できる）
+node_modules/
+
+# 秘密情報
+.env
+
+# Mac が自動で作るファイル
+.DS_Store
